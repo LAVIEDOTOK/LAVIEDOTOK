@@ -1,3 +1,6 @@
+wip  . light mode for best view  <3
+
+
 <picture>
   <source media="(prefers-color-scheme: dark)"srcset="https://github.com/user-attachments/assets/dc0c589b-50d9-4bc9-aeeb-2298686760f0" />
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/0621ac06-3433-48ec-b5e6-d47a6eed1c06" />
@@ -21,6 +24,3 @@
   </p>
 <p align="center">
   <img src="https://github.com/user-attachments/assets/30c5852b-5f21-4bed-9497-df377feab161" />
-
-
- wip . light mode for best view !
